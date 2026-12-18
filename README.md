@@ -3,13 +3,13 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23468927.svg)](https://doi.org/10.5281/zenodo.23468927)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Analysis code and manuscript source for our article in *ACM Games: Research and Practice* (accepted). Read the authors' version: [HTML](https://thomhak.github.io/playstyle-article/) · [Preprint PDF](https://thomhak.github.io/playstyle-article/manuscript.pdf) · [ACM version PDF](https://thomhak.github.io/playstyle-article/manuscript-acm.pdf) · [Word](https://thomhak.github.io/playstyle-article/manuscript.docx)
+Analysis code and manuscript source for our article in *ACM Games: Research and Practice*. Read the [published article](https://doi.org/10.1145/3860329) (open access) or the authors' version: [HTML](https://thomhak.github.io/playstyle-article/) · [Preprint PDF](https://thomhak.github.io/playstyle-article/manuscript.pdf) · [ACM version PDF](https://thomhak.github.io/playstyle-article/manuscript-acm.pdf) · [Word](https://thomhak.github.io/playstyle-article/manuscript.docx)
 
 **Authors:** [Thomas Hakman](https://thomashakman.com/) (University of Oxford), [Matti Vuorre](https://vuorre.com/) (Tilburg University), [Andrew K. Przybylski](https://www.przybylski.xyz/) (University of Oxford)
 
 ## Citation
 
-> Hakman, T., Vuorre, M., & Przybylski, A. K. (in press). Not all play is equal: In-game player behaviour predicts wellbeing differences. *Games: Research and Practice*. <https://doi.org/10.1145/3860329>
+> Hakman, T., Vuorre, M., & Przybylski, A. K. (2026). Not all play is equal: In-game player behaviour predicts wellbeing differences. *Games: Research and Practice*, *5*(1), Article 4. <https://doi.org/10.1145/3860329>
 
 The code is archived on Zenodo: <https://doi.org/10.5281/zenodo.23468927>.
 
