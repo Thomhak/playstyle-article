@@ -11,6 +11,21 @@ $if(acm-metadata.cctype)$
 $endif$
 \copyrightyear{$acm-metadata.copyright-year$}
 \acmYear{$acm-metadata.acm-year$}
+$-- Issue details, known once the article is assigned to an issue. Without
+$-- them acmart prints its defaults: volume 1, number 1, no article number
+$-- and the month in which the document is compiled.
+$if(acm-metadata.volume)$
+\acmVolume{$acm-metadata.volume$}
+$endif$
+$if(acm-metadata.number)$
+\acmNumber{$acm-metadata.number$}
+$endif$
+$if(acm-metadata.article)$
+\acmArticle{$acm-metadata.article$}
+$endif$
+$if(acm-metadata.month)$
+\acmMonth{$acm-metadata.month$}
+$endif$
 $-- Without a DOI, \acmDOI{} is emitted empty: acmart's own default is the
 $-- placeholder 10.1145/nnnnnnn.nnnnnnn, which would otherwise be printed.
 $if(acm-metadata.doi)$

@@ -109,8 +109,13 @@ acm-metadata:
   final: true
   journal: GAMES
   acmart-options: acmsmall,screen
-  copyright-year: 2026
-  acm-year: 2026
+  # Issue details of the published article: ACM Games 5(1), Article 4, March 2027
+  copyright-year: 2027
+  acm-year: 2027
+  volume: 5
+  number: 1
+  article: 4
+  month: 3
   # Open access under a Creative Commons licence (authors keep copyright).
   # cctype: by, by-sa, by-nd, by-nc, by-nc-sa, by-nc-nd or zero
   copyright: cc
